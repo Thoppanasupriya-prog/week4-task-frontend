@@ -1,0 +1,66 @@
+/* style.css */
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #36a5cd;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background-color: rgb(157, 201, 39);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: rgb(255, 89, 0);
+  color: #c0b7bf;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: rgb(43, 211, 30);
+}
+
+.task {
+  background-color: #e8e8e8;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.deleteButton {
+  background-color: red;
+  margin-top: 10px;
+}
+
+.weather-section {
+  margin-top: 40px;
+}
+
+#weatherResult {
+  margin-top: 20px;
+  font-size: 18px;
+}
